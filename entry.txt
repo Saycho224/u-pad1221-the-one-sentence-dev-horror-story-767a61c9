@@ -1,0 +1,1 @@
+On Monday the database was empty, the backups were stored inside the database, and the only witness was a cron job that had already deleted itself.
